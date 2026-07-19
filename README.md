@@ -194,8 +194,7 @@ careercompass/
    GEMINI_API_KEY=your-gemini-api-key
 
    # Optional — falls back to local file storage if omitted
-   MONGODB_URI=mongodb+srv://<username>:<password>@cluster0.mongodb.net/careercompass
-
+   MONGODB_URI=YOUR_URL
    JWT_SECRET=your-own-strong-secret
    ```
 
