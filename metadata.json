@@ -1,0 +1,6 @@
+{
+  "name": "CareerCompass",
+  "description": "AI-powered career & skill-gap advisor tailored for students and job-seekers in Tier-2/3 Indian cities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
