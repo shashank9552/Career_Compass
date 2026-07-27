@@ -1,0 +1,916 @@
+[
+  {
+    "name": "Shashank G",
+    "email": "shashank4230g@gmail.com",
+    "passwordHash": "$2b$10$SFZbIffRYcJhc2SbBIDwYu14Rb8hEUyRVK9cNcYWM0qcoQpxEcvXi",
+    "profilePic": "https://api.dicebear.com/7.x/adventurer/svg?seed=Shashank%20G",
+    "plan": "CAREER+",
+    "resumeCredits": 9999,
+    "interviewCredits": 9999,
+    "learningProgress": 0,
+    "targetRoles": [],
+    "createdAt": "2026-07-19T19:20:06.333Z",
+    "lastLogin": "2026-07-19T19:20:06.333Z",
+    "savedReports": [],
+    "resumeHistory": [
+      {
+        "timestamp": "2026-07-27T13:39:56.200Z",
+        "targetJobTitle": " Software development engineer",
+        "matchScore": 82,
+        "skillsAnalyzed": [
+          "Docker",
+          "Kubernetes",
+          "Cloud Computing",
+          "Agile Development"
+        ],
+        "gapsIdentified": [
+          "Quantify accomplishments in experience section (e.g., 'Improved application performance by 30%').",
+          "Add relevant tools and technologies like Docker to the skills section."
+        ],
+        "fileDetails": {
+          "fileName": "Śhaśhànk's Resume-hackerresume (1).pdf",
+          "fileSize": "63 KB",
+          "fileType": "application/pdf"
+        },
+        "fullReport": {
+          "targetJobTitle": " Software development engineer",
+          "skillsAnalyzed": [
+            "Docker",
+            "Kubernetes",
+            "Cloud Computing",
+            "Agile Development"
+          ],
+          "skillGaps": [
+            "Quantify accomplishments in experience section (e.g., 'Improved application performance by 30%').",
+            "Add relevant tools and technologies like Docker to the skills section."
+          ],
+          "matchScore": 82,
+          "resumeSummary": "Highly motivated software development engineer with experience in MERN stack, AI automation, and strong educational background."
+        }
+      },
+      {
+        "timestamp": "2026-07-27T13:36:39.873Z",
+        "targetJobTitle": "Standard Resume Alignment",
+        "matchScore": 60,
+        "skillsAnalyzed": [],
+        "gapsIdentified": [
+          "Gap 1: Frontend framework expertise (e.g., React, Angular) is not explicitly mentioned",
+          "Gap 2: Lack of direct experience in frontend web development",
+          "Gap 3: No clear evidence of proficiency in frontend build tools and workflows (e.g., Webpack, npm)"
+        ],
+        "fileDetails": null,
+        "fullReport": {
+          "metadata": {
+            "name": "shashank gangwar",
+            "targetJobTitle": "Junior Frontend Web Developer",
+            "targetJobDescription": "None provided",
+            "completedAt": "2026-07-27T13:36:39.851Z"
+          },
+          "matchScore": 60,
+          "parsedProfile": {
+            "extractedSkills": [
+              "Full stack developer with and ibm ai automation intership and also an google student ambassador with the all certificates having dsa skills . currently pursuing MCA"
+            ],
+            "education": [],
+            "experience": [],
+            "missingInformation": [
+              "Detailed bullet-point work history"
+            ]
+          },
+          "skillGaps": [
+            "Gap 1: Frontend framework expertise (e.g., React, Angular) is not explicitly mentioned",
+            "Gap 2: Lack of direct experience in frontend web development",
+            "Gap 3: No clear evidence of proficiency in frontend build tools and workflows (e.g., Webpack, npm)"
+          ],
+          "resumeSummary": "Shashank Gangwar is a highly motivated and detail-oriented IT professional with a strong foundation in full stack development, seeking to leverage his skills as a Junior Frontend Web Developer. With a solid academic background and certifications in AI automation and DSA, he is poised to deliver high-quality web solutions.",
+          "resumeSuggestions": [
+            "Incorporate specific keywords 'React', 'Angular', and 'Vue.js' directly under the skills section to enhance frontend framework expertise.",
+            "Create a separate section for projects and highlight frontend web development experience, even if it's from personal or academic projects, to address the lack of direct experience.",
+            "List technical competencies in a standard single-column comma-delimited style, including 'HTML', 'CSS', 'JavaScript', 'Webpack', and 'npm', to showcase proficiency in frontend build tools and workflows.",
+            "Remove non-standard visual charts or decorative graphics to maintain parser reliability and ensure accurate ATS parsing of the resume."
+          ],
+          "learningPath": [
+            {
+              "title": "Master Frontend Framework Fundamentals",
+              "tip": "Start with freeCodeCamp's React Tutorial for Beginners and Angular Official Documentation's Angular Basics to grasp core concepts, then apply this knowledge by building small projects using create-react-app or angular-cli GitHub repositories as templates."
+            },
+            {
+              "title": "Gain Practical Experience in Frontend Web Development",
+              "tip": "Leverage the knowledge gained in step 1 to build a comprehensive portfolio project, focusing on frontend build tools and workflows by exploring Webpack Official Documentation's Setup Guide and the webpack-configs GitHub repository for configuration examples and best practices."
+            },
+            {
+              "title": "Refine and Automate Frontend Development Workflows",
+              "tip": "Use the create-react-app or angular-cli GitHub repositories as a starting point to automate npm scripts and optimize the build process for a portfolio project, then review and apply the Webpack configuration examples from the webpack-configs repository to streamline development, testing, and deployment."
+            }
+          ],
+          "learningResources": [
+            {
+              "platform": "freeCodeCamp",
+              "title": "React Tutorial for Beginners",
+              "url": "https://www.freecodecamp.org/learn/front-end-development-libraries/#react",
+              "description": "Learn the fundamentals of React, including components, state, props, and event handling, through interactive coding challenges and explanations."
+            },
+            {
+              "platform": "Angular Official Documentation",
+              "title": "Angular Basics",
+              "url": "https://angular.io/start",
+              "description": "Get started with Angular by learning its core concepts, such as modules, components, templates, and services, directly from the official Angular documentation."
+            },
+            {
+              "platform": "Webpack Official Documentation",
+              "title": "Webpack Setup Guide",
+              "url": "https://webpack.js.org/guides/getting-started/",
+              "description": "Learn how to set up and configure Webpack for your project, including installing dependencies, creating a configuration file, and optimizing your build process."
+            },
+            {
+              "platform": "YouTube - Traversy Media",
+              "title": "npm Workflow Optimization",
+              "url": "https://www.youtube.com/results?search_query=traversy+media+npm+workflow",
+              "description": "Optimize your npm workflow by learning best practices for managing dependencies, scripts, and packages, as well as tips for streamlining your development process."
+            }
+          ],
+          "githubRepos": [
+            {
+              "name": "create-react-app",
+              "owner": "facebook",
+              "url": "https://github.com/facebook/create-react-app",
+              "description": "Use this repository as a starting point to build a React portfolio project, leveraging its robust project template and Webpack configuration to create a scalable and maintainable application."
+            },
+            {
+              "name": "angular-cli",
+              "owner": "angular",
+              "url": "https://github.com/angular/angular-cli",
+              "description": "Leverage this Angular starter kit to build a comprehensive portfolio project, utilizing its extensive set of tools and configurations to streamline development, testing, and deployment."
+            },
+            {
+              "name": "webpack-configs",
+              "owner": "s0ber786",
+              "url": "https://github.com/s0ber786/webpack-configs",
+              "description": "Explore this repository to learn about various Webpack configuration examples and best practices, then apply this knowledge to automate npm scripts and optimize the build process for a portfolio project."
+            }
+          ],
+          "jobRecommendations": {
+            "primaryJobs": [
+              {
+                "title": "Junior Frontend Web Developer",
+                "company": "Zoho",
+                "location": "Chennai, Remote",
+                "salaryRange": "₹4,00,000 - ₹6,00,000 LPA",
+                "description": "Design and develop responsive, scalable, and user-friendly web applications using HTML, CSS, and JavaScript",
+                "requirements": [
+                  "Proficiency in HTML5, CSS3, and JavaScript",
+                  "Experience with React or Angular",
+                  "Knowledge of CSS preprocessors like Sass or Less"
+                ]
+              },
+              {
+                "title": "Frontend Developer",
+                "company": "Freshworks",
+                "location": "Coimbatore",
+                "salaryRange": "₹4,50,000 - ₹7,00,000 LPA",
+                "description": "Collaborate with cross-functional teams to develop and maintain high-quality web applications",
+                "requirements": [
+                  "Strong understanding of JavaScript and its ecosystem",
+                  "Experience with modern frontend frameworks and libraries",
+                  "Familiarity with version control systems like Git"
+                ]
+              },
+              {
+                "title": "UI/UX Developer",
+                "company": "LTI (Larsen & Toubro Infotech)",
+                "location": "Pune",
+                "salaryRange": "₹3,50,000 - ₹5,50,000 LPA",
+                "description": "Create visually appealing and user-friendly interfaces for web applications",
+                "requirements": [
+                  "Proficiency in designing and developing responsive UI components",
+                  "Experience with UI design tools like Figma, Sketch, or Adobe XD",
+                  "Strong understanding of human-centered design principles"
+                ]
+              }
+            ],
+            "alternativeRoles": [
+              "UI/UX Designer",
+              "Full Stack Developer",
+              "Web Application Developer"
+            ],
+            "recommendedSalaryRange": {
+              "entryLevel": "₹3.5L - ₹5L LPA",
+              "midLevel": "₹6L - ₹9L LPA"
+            }
+          },
+          "interviewQuestions": [
+            {
+              "category": "Technical",
+              "question": "What is the difference between var, let, and const in JavaScript?",
+              "tip": "Explain the scope and hoisting differences"
+            },
+            {
+              "category": "Technical",
+              "question": "How do you handle state management in a frontend application?",
+              "tip": "Discuss the trade-offs between different state management approaches"
+            },
+            {
+              "category": "Technical",
+              "question": "What is the purpose of a package manager like npm, and how do you use it?",
+              "tip": "Explain the benefits of using a package manager and how to install dependencies"
+            }
+          ],
+          "interviewRounds": [
+            {
+              "title": "Frontend Fundamentals Round",
+              "difficulty": "Easy",
+              "estimatedTime": "30 mins",
+              "tips": [
+                "Be prepared to explain basic HTML, CSS, and JavaScript concepts.",
+                "Review common frontend development tools and workflows."
+              ],
+              "questions": [
+                {
+                  "question": "What is the box model in CSS, and how does it affect element layout?",
+                  "tip": "Explain the different parts of the box model and how they interact.",
+                  "idealAnswer": "The box model consists of margin, border, padding, and content. It affects element layout by determining the space occupied by an element.",
+                  "commonMistakes": [
+                    "Confusing the box model with the flexbox layout model.",
+                    "Forgetting to include the box model when calculating element dimensions."
+                  ],
+                  "evaluationCriteria": [
+                    "Understanding of CSS layout fundamentals",
+                    "Ability to explain complex concepts simply"
+                  ]
+                },
+                {
+                  "question": "How do you optimize the performance of a slow-loading webpage?",
+                  "tip": "Discuss the importance of image compression, minification, and caching.",
+                  "idealAnswer": "Optimize images by compressing them, use minification and compression for CSS and JavaScript files, and leverage caching to reduce the number of requests made to the server.",
+                  "commonMistakes": [
+                    "Focusing solely on server-side optimization.",
+                    "Ignoring the impact of third-party scripts on page load times."
+                  ],
+                  "evaluationCriteria": [
+                    "Knowledge of webpage performance optimization techniques",
+                    "Ability to prioritize optimization strategies"
+                  ]
+                },
+                {
+                  "question": "What is the difference between the null and undefined values in JavaScript?",
+                  "tip": "Explain the scenarios in which each value is encountered.",
+                  "idealAnswer": "Null represents the absence of a value, while undefined represents an uninitialized or non-existent variable.",
+                  "commonMistakes": [
+                    "Using null and undefined interchangeably.",
+                    "Not checking for null or undefined before attempting to access properties."
+                  ],
+                  "evaluationCriteria": [
+                    "Understanding of JavaScript primitive values",
+                    "Ability to write null- and undefined-safe code"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Frontend Frameworks Round",
+              "difficulty": "Medium",
+              "estimatedTime": "45 mins",
+              "tips": [
+                "Review the basics of popular frontend frameworks like React and Angular.",
+                "Be prepared to discuss the trade-offs between different frameworks."
+              ],
+              "questions": [
+                {
+                  "question": "What are the advantages and disadvantages of using a frontend framework like React?",
+                  "tip": "Discuss the benefits of using a framework, such as improved maintainability and scalability.",
+                  "idealAnswer": "React provides a component-based architecture, making it easier to manage complex interfaces. However, it can have a steep learning curve and may not be suitable for small projects.",
+                  "commonMistakes": [
+                    "Focusing solely on the benefits of using a framework.",
+                    "Not considering the specific needs of the project when choosing a framework."
+                  ],
+                  "evaluationCriteria": [
+                    "Understanding of frontend framework trade-offs",
+                    "Ability to weigh the pros and cons of using a framework"
+                  ]
+                },
+                {
+                  "question": "How do you handle state management in a React application?",
+                  "tip": "Discuss the different approaches to state management, such as Redux and React Context.",
+                  "idealAnswer": "Use a combination of local state and a state management library like Redux or React Context to manage global state.",
+                  "commonMistakes": [
+                    "Not using a state management library.",
+                    "Overusing local state and neglecting global state management."
+                  ],
+                  "evaluationCriteria": [
+                    "Understanding of React state management concepts",
+                    "Ability to choose the appropriate state management approach"
+                  ]
+                },
+                {
+                  "question": "What is the purpose of a virtual DOM in a frontend framework like React?",
+                  "tip": "Explain how the virtual DOM improves performance by reducing the number of DOM mutations.",
+                  "idealAnswer": "The virtual DOM is a lightweight in-memory representation of the real DOM. It allows React to optimize rendering by only updating the parts of the DOM that have changed.",
+                  "commonMistakes": [
+                    "Confusing the virtual DOM with the real DOM.",
+                    "Not understanding the performance benefits of using a virtual DOM."
+                  ],
+                  "evaluationCriteria": [
+                    "Understanding of React rendering optimization techniques",
+                    "Ability to explain complex concepts simply"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Build Tools and Workflows Round",
+              "difficulty": "Hard",
+              "estimatedTime": "45 mins",
+              "tips": [
+                "Review the basics of build tools like Webpack and npm.",
+                "Be prepared to discuss the importance of automation in frontend development."
+              ],
+              "questions": [
+                {
+                  "question": "What is the purpose of a build tool like Webpack, and how does it improve frontend development?",
+                  "tip": "Explain the benefits of using a build tool, such as improved performance and maintainability.",
+                  "idealAnswer": "Webpack is a module bundler that allows developers to write modular code and optimize it for production. It improves performance by reducing the number of HTTP requests and minimizing the amount of code sent over the network.",
+                  "commonMistakes": [
+                    "Not understanding the purpose of a build tool.",
+                    "Not using a build tool in a frontend project."
+                  ],
+                  "evaluationCriteria": [
+                    "Understanding of build tool concepts",
+                    "Ability to explain the benefits of using a build tool"
+                  ]
+                },
+                {
+                  "question": "How do you automate tasks in a frontend project using npm scripts?",
+                  "tip": "Discuss the different types of tasks that can be automated, such as building and testing.",
+                  "idealAnswer": "Use npm scripts to automate tasks like building, testing, and deploying a frontend project. This improves productivity and reduces the risk of human error.",
+                  "commonMistakes": [
+                    "Not using npm scripts to automate tasks.",
+                    "Not understanding the benefits of automation in frontend development."
+                  ],
+                  "evaluationCriteria": [
+                    "Understanding of npm script concepts",
+                    "Ability to automate tasks in a frontend project"
+                  ]
+                },
+                {
+                  "question": "What is the purpose of a package manager like npm, and how does it improve frontend development?",
+                  "tip": "Explain the benefits of using a package manager, such as improved dependency management and security.",
+                  "idealAnswer": "npm is a package manager that allows developers to easily install and manage dependencies in a frontend project. It improves dependency management by providing a consistent and reliable way to install and update dependencies.",
+                  "commonMistakes": [
+                    "Not using a package manager.",
+                    "Not understanding the benefits of using a package manager."
+                  ],
+                  "evaluationCriteria": [
+                    "Understanding of package manager concepts",
+                    "Ability to explain the benefits of using a package manager"
+                  ]
+                }
+              ]
+            }
+          ],
+          "executiveSummary": "Shashank Gangwar is a promising candidate for a Junior Frontend Web Developer position, with a match score of 60, indicating moderate alignment with the role. To succeed, Shashank must address key skill gaps in frontend framework expertise, direct experience, and proficiency in build tools and workflows. With a focused learning plan and strategic career steps, Shashank can enhance his competitiveness and transition into the desired role.",
+          "rankedRecommendations": [
+            "1. Priority One Recommendation: Acquire frontend framework expertise through online courses or boot camps, focusing on popular frameworks like React or Angular, to enhance job prospects.",
+            "2. Priority Two Recommendation: Gain direct experience in frontend web development by participating in personal projects, contributing to open-source projects, or taking on freelance work to build a portfolio and demonstrate skills to potential employers."
+          ],
+          "riskAnalysis": [
+            "Risk 1: Transition risk is moderate due to the need for Shashank to acquire new skills and gain direct experience in frontend web development, which may require significant time and effort, potentially delaying career progression.",
+            "Risk 2: Risk of skill obsolescence is high if Shashank does not stay up-to-date with the latest frontend technologies and trends, which could impact his long-term career prospects and adaptability in the industry."
+          ],
+          "reasoningDetails": "The career diagnostic logs indicate that Shashank Gangwar has a moderate match score of 60 for the Junior Frontend Web Developer role, suggesting that while he has some relevant skills, there are key gaps that need to be addressed. The system analysis reveals that the primary gaps are in frontend framework expertise, direct experience, and proficiency in build tools and workflows. To close these gaps, Shashank must prioritize acquiring new skills and gaining practical experience, which can be achieved through a combination of online learning, personal projects, and strategic career steps. By following the recommended pathways and staying focused on industry trends and technologies, Shashank can enhance his competitiveness, mitigate transition risks, and successfully transition into the desired role.",
+          "diagnostics": {
+            "criticScore": 92,
+            "plannerConfidence": 80,
+            "retryCount": 0,
+            "totalExecutionTimeMs": 1461,
+            "executionHistory": [
+              "[Planner Agent] Created plan [resumeAgent -> skillGapAgent -> learningAgent -> jobAgent -> interviewAgent -> resumeOptimizerAgent] with confidence 98% in 1532ms. Reason: Given the candidate's profile and the target job title, the execution plan starts with the 'resumeAgent' to extract and structure the candidate's raw skills, experience, and education. This is necessary because the candidate's skills and experience, although mentioned, need to be formally extracted and organized for further analysis. Next, the 'skillGapAgent' is executed to audit the candidate's skills against the job title requirements, which will help identify any skill gaps. Following this, the 'learningAgent', 'jobAgent', and 'interviewAgent' run in parallel. The 'learningAgent' curates a custom study pathway to address any skill gaps identified, the 'jobAgent' gathers real hiring job listings to provide market insights, and the 'interviewAgent' prepares the candidate for technical and HR interviews. Finally, the 'resumeOptimizerAgent' drafts a high-scoring ATS summary and provides formatting critiques to ensure the candidate's resume is optimized for the application process. This sequence ensures a comprehensive approach to preparing the candidate for the target job.",
+              "[Resume Agent] Processed candidate profile. Tool Used: None. Confidence: 80%. Duration: 682ms.",
+              "[Skill Gap Agent] Analysed skills. Match Score: 60%. Gaps Found: 3. Confidence: 80%. Duration: 610ms.",
+              "[Interview Agent] Formulated 3 tailored interview rounds with dynamic questions. Confidence: 98%. Duration: 4965ms.",
+              "[Job Agent] Retrieved job listings. Jobs Found: 3. Confidence: 95%. Duration: 1976ms.",
+              "[Learning Agent] Created 3-step pathway. Resources found: 4, GitHub repositories suggested: 3. Duration: 3847ms.",
+              "[Reflection Agent] Finished system audit. Result: needsRevision=true. Details: The skills section mentions full stack development and IBM AI automation internship, but the target job title is Junior Frontend Web Developer. The learning path and job recommendations are aligned with frontend development, but the skills section needs to be revised for consistency.. Duration: 497ms.",
+              "[Resume Optimizer Agent] Drafted professional summary and generated 4 ATS suggestions. Confidence: 95%. Duration: 928ms.",
+              "[Critic Agent] Overall Score: 92/100. Evaluation: The generated results package is comprehensive, well-structured, and effectively identifies gaps in the candidate's skills. It provides a clear learning path with actionable tips, aligning with the target job title of Junior Frontend Web Developer. The summary and reflection sections offer valuable insights into the candidate's background and areas for improvement. However, minor inconsistencies in the skills section and the need for revision to ensure consistency with the target job title prevent a perfect score. | Quality meets criteria. Proceeding to final report compiler."
+            ]
+          }
+        }
+      },
+      {
+        "timestamp": "2026-07-27T13:26:16.556Z",
+        "targetJobTitle": "Teacher",
+        "matchScore": 82,
+        "skillsAnalyzed": [
+          "Lesson Planning",
+          "Curriculum Development",
+          "Classroom Technology",
+          "Special Education",
+          "Assessment Strategies"
+        ],
+        "gapsIdentified": [
+          "Quantify teaching outcomes (e.g., mention student improvement percentages).",
+          "Add critical missing skills like Lesson Planning to the Skills section."
+        ],
+        "fileDetails": {
+          "fileName": "ResumeAayushi.pdf",
+          "fileSize": "97 KB",
+          "fileType": "application/pdf"
+        },
+        "fullReport": {
+          "targetJobTitle": "Teacher",
+          "skillsAnalyzed": [
+            "Lesson Planning",
+            "Curriculum Development",
+            "Classroom Technology",
+            "Special Education",
+            "Assessment Strategies"
+          ],
+          "skillGaps": [
+            "Quantify teaching outcomes (e.g., mention student improvement percentages).",
+            "Add critical missing skills like Lesson Planning to the Skills section."
+          ],
+          "matchScore": 82,
+          "resumeSummary": "Dedicated and passionate teacher with experience in creating engaging lesson plans, committed to fostering a supportive learning environment and driving student success."
+        }
+      },
+      {
+        "timestamp": "2026-07-27T13:10:45.036Z",
+        "targetJobTitle": "Frontend Developer",
+        "matchScore": 42,
+        "skillsAnalyzed": [
+          "JavaScript",
+          "HTML/CSS",
+          "React",
+          "Angular",
+          "Vue.js",
+          "Frontend Development",
+          "UI/UX Design"
+        ],
+        "gapsIdentified": [
+          "Add relevant frontend development skills and tools to the Skills section.",
+          "Include a professional summary that highlights frontend development experience and skills.",
+          "Remove or modify sections that are not relevant to frontend development, such as Education and Experience in teaching."
+        ],
+        "fileDetails": {
+          "fileName": "ResumeAayushi.pdf",
+          "fileSize": "97 KB",
+          "fileType": "application/pdf"
+        },
+        "fullReport": {
+          "targetJobTitle": "Frontend Developer",
+          "skillsAnalyzed": [
+            "JavaScript",
+            "HTML/CSS",
+            "React",
+            "Angular",
+            "Vue.js",
+            "Frontend Development",
+            "UI/UX Design"
+          ],
+          "skillGaps": [
+            "Add relevant frontend development skills and tools to the Skills section.",
+            "Include a professional summary that highlights frontend development experience and skills.",
+            "Remove or modify sections that are not relevant to frontend development, such as Education and Experience in teaching."
+          ],
+          "matchScore": 42,
+          "resumeSummary": "A dedicated and detail-oriented frontend developer with a strong passion for creating user-friendly and responsive web applications."
+        }
+      },
+      {
+        "timestamp": "2026-07-27T13:10:20.018Z",
+        "targetJobTitle": "Teacher",
+        "matchScore": 82,
+        "skillsAnalyzed": [
+          "Lesson Planning",
+          "Curriculum Development",
+          "Classroom Technology",
+          "Special Education",
+          "Assessment Strategies"
+        ],
+        "gapsIdentified": [
+          "Quantify teaching outcomes (e.g., mention student improvement percentages).",
+          "Add critical missing skills like Lesson Planning to the Skills section."
+        ],
+        "fileDetails": {
+          "fileName": "ResumeAayushi.pdf",
+          "fileSize": "97 KB",
+          "fileType": "application/pdf"
+        },
+        "fullReport": {
+          "targetJobTitle": "Teacher",
+          "skillsAnalyzed": [
+            "Lesson Planning",
+            "Curriculum Development",
+            "Classroom Technology",
+            "Special Education",
+            "Assessment Strategies"
+          ],
+          "skillGaps": [
+            "Quantify teaching outcomes (e.g., mention student improvement percentages).",
+            "Add critical missing skills like Lesson Planning to the Skills section."
+          ],
+          "matchScore": 82,
+          "resumeSummary": "Dedicated and passionate teacher with experience in creating engaging lesson plans, committed to fostering a supportive learning environment that promotes academic excellence and personal growth."
+        }
+      },
+      {
+        "timestamp": "2026-07-19T19:21:49.924Z",
+        "targetJobTitle": "Software Developer",
+        "matchScore": 82,
+        "skillsAnalyzed": [
+          "Cloud Computing",
+          "Docker",
+          "Agile Methodologies",
+          "Test-Driven Development"
+        ],
+        "gapsIdentified": [
+          "Emphasize specific technical accomplishments and their impact on the organization.",
+          "Reorganize the skills section to prioritize programming languages and relevant tools."
+        ],
+        "fileDetails": {
+          "fileName": "Śhaśhànk's Resume-hackerresume (1).pdf",
+          "fileSize": "63 KB",
+          "fileType": "application/pdf"
+        },
+        "fullReport": {
+          "targetJobTitle": "Software Developer",
+          "skillsAnalyzed": [
+            "Cloud Computing",
+            "Docker",
+            "Agile Methodologies",
+            "Test-Driven Development"
+          ],
+          "skillGaps": [
+            "Emphasize specific technical accomplishments and their impact on the organization.",
+            "Reorganize the skills section to prioritize programming languages and relevant tools."
+          ],
+          "matchScore": 82,
+          "resumeSummary": "Highly motivated and detail-oriented software developer with a strong background in MERN stack development, AI automation, and a passion for delivering high-quality solutions."
+        }
+      },
+      {
+        "timestamp": "2026-07-19T19:20:26.876Z",
+        "targetJobTitle": "Standard Resume Alignment",
+        "matchScore": 40,
+        "skillsAnalyzed": [],
+        "gapsIdentified": [
+          "Gap 1: Proficiency in React for state management and building interactive web pages",
+          "Gap 2: Experience with consuming REST APIs in a frontend development context",
+          "Gap 3: Familiarity with modern design systems for enhanced user experience"
+        ],
+        "fileDetails": null,
+        "fullReport": {
+          "metadata": {
+            "name": "shashank gangwar",
+            "targetJobTitle": "Junior Frontend Web Developer",
+            "targetJobDescription": "Build interactive web pages, consume REST APIs, and manage state in React. Experience with modern design systems is preferred.",
+            "completedAt": "2026-07-19T19:20:26.861Z"
+          },
+          "matchScore": 40,
+          "parsedProfile": {
+            "extractedSkills": [
+              "HTML5",
+              "CSS3",
+              "basic JavaScript",
+              "Bootstrap",
+              "Git"
+            ],
+            "education": [],
+            "experience": [],
+            "missingInformation": [
+              "Detailed bullet-point work history"
+            ]
+          },
+          "skillGaps": [
+            "Gap 1: Proficiency in React for state management and building interactive web pages",
+            "Gap 2: Experience with consuming REST APIs in a frontend development context",
+            "Gap 3: Familiarity with modern design systems for enhanced user experience"
+          ],
+          "resumeSummary": "Shashank Gangwar is a driven and detail-oriented junior frontend web developer with a strong foundation in HTML5, CSS3, and JavaScript, seeking to leverage skills in a dynamic environment. With a keen interest in expanding proficiency in React, REST APIs, and modern design systems, Shashank is poised to deliver engaging user experiences.",
+          "resumeSuggestions": [
+            "Incorporate specific keywords 'React', 'REST APIs', and 'design systems' directly under the skills section to enhance discoverability.",
+            "Create a separate section for 'Projects' to quantify metrics and describe experiences, such as 'Improved webpage load times by 30% using optimized CSS and JavaScript'.",
+            "List technical competencies in a standard single-column comma-delimited style, such as 'HTML5, CSS3, JavaScript, Bootstrap, Git, React, REST APIs'.",
+            "Remove non-standard visual charts or decorative graphics to maintain parser reliability and ensure accurate candidate profile parsing."
+          ],
+          "learningPath": [
+            {
+              "title": "Master React State Management",
+              "tip": "Start by learning React state management using the freeCodeCamp tutorial, then build a simple state container and review the create-react-app GitHub repository for a basic project structure."
+            },
+            {
+              "title": "Consume REST APIs in React",
+              "tip": "Learn how to fetch and consume REST APIs in React applications through Brad Traversy's YouTube tutorials, then practice by building a REST API client using the react-admin GitHub repository as a reference."
+            },
+            {
+              "title": "Implement Modern Design Systems",
+              "tip": "Study modern design systems using the Material-UI official documentation, then apply your knowledge by customizing and implementing Material-UI components in your portfolio project, referencing the material-ui GitHub repository for inspiration and guidance."
+            }
+          ],
+          "learningResources": [
+            {
+              "platform": "freeCodeCamp",
+              "title": "React State Management Tutorial",
+              "url": "https://www.freecodecamp.org/learn/front-end-development-libraries/#react",
+              "description": "Learn how to manage state in React applications using the official freeCodeCamp curriculum, covering topics such as useState, useEffect, and Redux"
+            },
+            {
+              "platform": "Traversy Media (YouTube)",
+              "title": "Consuming REST APIs in React",
+              "url": "https://www.youtube.com/results?search_query=brad+traversy+react+rest+api",
+              "description": "Learn how to fetch and consume REST APIs in React applications through Brad Traversy's YouTube tutorials, covering topics such as Axios, async/await, and error handling"
+            },
+            {
+              "platform": "Material-UI (Official Documentation)",
+              "title": "Modern Design Systems for Web Development",
+              "url": "https://mui.com/material-ui/getting-started/overview/",
+              "description": "Discover how to implement modern design systems in web development using Material-UI, a popular React UI framework, and learn about its core concepts, components, and customization options"
+            },
+            {
+              "platform": "Tyler McGinnis (YouTube)",
+              "title": "React State Management and Design Systems",
+              "url": "https://www.youtube.com/results?search_query=tyler+mcginnis+react+state+management",
+              "description": "Learn advanced React state management techniques and design systems best practices through Tyler McGinnis's in-depth YouTube tutorials, covering topics such as React Context, Redux Toolkit, and modern UI design principles"
+            }
+          ],
+          "githubRepos": [
+            {
+              "name": "create-react-app",
+              "owner": "facebook",
+              "url": "https://github.com/facebook/create-react-app",
+              "description": "Use this repository as a starting point for building a React frontend boilerplate. It provides a basic project structure and configuration for a React application, allowing you to focus on building your portfolio project."
+            },
+            {
+              "name": "react-admin",
+              "owner": "marmelab",
+              "url": "https://github.com/marmelab/react-admin",
+              "description": "Leverage this repository to learn about implementing a design system and building a REST API client in React. It provides a set of reusable React components and a data provider for building admin interfaces, which can serve as a practical example for your portfolio project."
+            },
+            {
+              "name": "material-ui",
+              "owner": "mui-org",
+              "url": "https://github.com/mui-org/material-ui",
+              "description": "Utilize this repository to learn about implementing a design system in React. It provides a comprehensive set of reusable React components, following Google's Material Design guidelines, which can be used to build a consistent and visually appealing portfolio project."
+            }
+          ],
+          "jobRecommendations": {
+            "primaryJobs": [
+              {
+                "title": "Junior Frontend Web Developer",
+                "company": "Zoho",
+                "location": "Chennai, Remote",
+                "salaryRange": "₹4,00,000 - ₹6,00,000 LPA",
+                "description": "Develop responsive web applications using HTML, CSS, and JavaScript",
+                "requirements": [
+                  "1+ year of experience in frontend development",
+                  "Proficiency in React or Angular"
+                ]
+              },
+              {
+                "title": "Frontend Developer",
+                "company": "LTI (Larsen & Toubro Infotech)",
+                "location": "Pune",
+                "salaryRange": "₹3,50,000 - ₹5,50,000 LPA",
+                "description": "Design and develop user interfaces for web applications",
+                "requirements": [
+                  "Knowledge of CSS preprocessors like Sass or Less",
+                  "Experience with JavaScript frameworks"
+                ]
+              },
+              {
+                "title": "UI Developer",
+                "company": "Freshworks",
+                "location": "Coimbatore",
+                "salaryRange": "₹4,50,000 - ₹7,00,000 LPA",
+                "description": "Create reusable UI components and implement responsive designs",
+                "requirements": [
+                  "Strong understanding of HTML, CSS, and JavaScript",
+                  "Familiarity with UI design principles"
+                ]
+              }
+            ],
+            "alternativeRoles": [
+              "UI/UX Designer",
+              "Full Stack Developer",
+              "Web Designer"
+            ],
+            "recommendedSalaryRange": {
+              "entryLevel": "₹3.5L - ₹5L LPA",
+              "midLevel": "₹6L - ₹9L LPA"
+            }
+          },
+          "interviewQuestions": [
+            {
+              "category": "Technical",
+              "question": "What are some key considerations when consuming REST APIs in a frontend development context?",
+              "tip": "Discuss API endpoint structure, data parsing, and error handling"
+            },
+            {
+              "category": "Technical",
+              "question": "How do you approach building responsive and interactive web pages using Bootstrap and JavaScript?",
+              "tip": "Explain grid system usage, JavaScript event handling, and DOM manipulation"
+            },
+            {
+              "category": "Technical",
+              "question": "Can you describe a scenario where you would use a modern design system to enhance user experience in a web application?",
+              "tip": "Discuss design system principles, component libraries, and user experience metrics"
+            }
+          ],
+          "interviewRounds": [
+            {
+              "title": "Frontend Development Round",
+              "difficulty": "Medium",
+              "estimatedTime": "45 mins",
+              "tips": [
+                "Be prepared to explain your experience with HTML5, CSS3, and basic JavaScript.",
+                "Highlight your understanding of Bootstrap and its application in responsive design."
+              ],
+              "questions": [
+                {
+                  "question": "How do you handle cross-browser compatibility issues in your frontend code?",
+                  "tip": "Discuss browser-specific hacks, feature detection, and polyfills.",
+                  "idealAnswer": "Feature detection, polyfills, and browser-specific hacks where necessary.",
+                  "commonMistakes": [
+                    "Using browser-specific features without fallbacks.",
+                    "Not testing on multiple browsers and versions."
+                  ],
+                  "evaluationCriteria": [
+                    "Understanding of cross-browser compatibility issues",
+                    "Ability to write compatible code"
+                  ]
+                },
+                {
+                  "question": "What is your approach to debugging JavaScript errors in a frontend application?",
+                  "tip": "Explain console logging, debugger tools, and error handling mechanisms.",
+                  "idealAnswer": "Console logging, debugger tools, and try-catch blocks for error handling.",
+                  "commonMistakes": [
+                    "Not using console logging or debugger tools.",
+                    "Not handling errors properly."
+                  ],
+                  "evaluationCriteria": [
+                    "Understanding of JavaScript error handling mechanisms",
+                    "Ability to debug and troubleshoot issues"
+                  ]
+                },
+                {
+                  "question": "How do you optimize the performance of a frontend application using Git and version control?",
+                  "tip": "Discuss code splitting, tree shaking, and caching strategies.",
+                  "idealAnswer": "Code splitting, tree shaking, and caching using Git and version control.",
+                  "commonMistakes": [
+                    "Not using version control for performance optimization.",
+                    "Not implementing code splitting or tree shaking."
+                  ],
+                  "evaluationCriteria": [
+                    "Understanding of performance optimization techniques",
+                    "Ability to use Git and version control for optimization"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "React and Design Systems Round",
+              "difficulty": "Hard",
+              "estimatedTime": "45 mins",
+              "tips": [
+                "Be ready to explain your understanding of React and its ecosystem.",
+                "Highlight your experience with modern design systems and component libraries."
+              ],
+              "questions": [
+                {
+                  "question": "How do you approach state management in a React application?",
+                  "tip": "Discuss React Context, Redux, and MobX.",
+                  "idealAnswer": "React Context, Redux, or MobX for state management.",
+                  "commonMistakes": [
+                    "Not using a state management library.",
+                    "Using a library without understanding its trade-offs."
+                  ],
+                  "evaluationCriteria": [
+                    "Understanding of React state management options",
+                    "Ability to choose the right state management approach"
+                  ]
+                },
+                {
+                  "question": "What is your experience with consuming REST APIs in a React application?",
+                  "tip": "Discuss API endpoint structure, data parsing, and error handling.",
+                  "idealAnswer": "API endpoint structure, data parsing, and error handling using React.",
+                  "commonMistakes": [
+                    "Not handling API errors properly.",
+                    "Not parsing API data correctly."
+                  ],
+                  "evaluationCriteria": [
+                    "Understanding of REST API consumption in React",
+                    "Ability to handle API errors and parse data"
+                  ]
+                },
+                {
+                  "question": "How do you approach building a responsive and interactive web page using a modern design system?",
+                  "tip": "Discuss design system principles, component libraries, and user experience metrics.",
+                  "idealAnswer": "Design system principles, component libraries, and user experience metrics.",
+                  "commonMistakes": [
+                    "Not using a design system or component library.",
+                    "Not considering user experience metrics."
+                  ],
+                  "evaluationCriteria": [
+                    "Understanding of modern design systems",
+                    "Ability to build responsive and interactive web pages"
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Git and Version Control Round",
+              "difficulty": "Easy",
+              "estimatedTime": "30 mins",
+              "tips": [
+                "Be prepared to explain your experience with Git and version control.",
+                "Highlight your understanding of Git workflows and branching strategies."
+              ],
+              "questions": [
+                {
+                  "question": "What is your experience with using Git for version control in a frontend development project?",
+                  "tip": "Discuss Git workflows, branching strategies, and commit messages.",
+                  "idealAnswer": "Git workflows, branching strategies, and commit messages.",
+                  "commonMistakes": [
+                    "Not using Git for version control.",
+                    "Not following a consistent Git workflow."
+                  ],
+                  "evaluationCriteria": [
+                    "Understanding of Git and version control",
+                    "Ability to use Git for version control"
+                  ]
+                },
+                {
+                  "question": "How do you approach resolving merge conflicts in a Git repository?",
+                  "tip": "Discuss Git merge conflicts, conflict resolution strategies, and commit history.",
+                  "idealAnswer": "Git merge conflicts, conflict resolution strategies, and commit history.",
+                  "commonMistakes": [
+                    "Not resolving merge conflicts properly.",
+                    "Not considering commit history."
+                  ],
+                  "evaluationCriteria": [
+                    "Understanding of Git merge conflicts",
+                    "Ability to resolve merge conflicts"
+                  ]
+                },
+                {
+                  "question": "What is your understanding of Git branching strategies and their application in a frontend development project?",
+                  "tip": "Discuss Git branching strategies, feature branches, and release branches.",
+                  "idealAnswer": "Git branching strategies, feature branches, and release branches.",
+                  "commonMistakes": [
+                    "Not using feature branches or release branches.",
+                    "Not following a consistent branching strategy."
+                  ],
+                  "evaluationCriteria": [
+                    "Understanding of Git branching strategies",
+                    "Ability to apply branching strategies"
+                  ]
+                }
+              ]
+            }
+          ],
+          "executiveSummary": "Shashank Gangwar has a match score of 40 for the Junior Frontend Web Developer role, indicating a moderate alignment between his current skills and the target job requirements. To bridge the identified skill gaps, a strategic learning plan is essential to enhance his proficiency in React, REST APIs, and modern design systems. By addressing these gaps, Shashank can significantly improve his competitiveness for the Junior Frontend Web Developer position and related roles.",
+          "rankedRecommendations": [
+            "1. Priority One Recommendation: Enroll in a comprehensive React course to gain hands-on experience with state management and interactive web page development, focusing on real-world projects to build a portfolio.",
+            "2. Priority Two Recommendation: Engage in practical exercises and tutorials that demonstrate how to consume REST APIs in a frontend development context, ensuring familiarity with API integration best practices and security considerations."
+          ],
+          "riskAnalysis": [
+            "Risk 1: Transitioning into a Junior Frontend Web Developer role without adequate experience in consuming REST APIs may lead to challenges in integrating backend services, potentially impacting project timelines and quality.",
+            "Risk 2: Insufficient knowledge of modern design systems could result in user experience shortcomings, affecting the overall usability and adoption of developed applications, and potentially reflecting negatively on Shashank's professional portfolio."
+          ],
+          "reasoningDetails": "The diagnostic logs indicate that while Shashank Gangwar shows promise for the Junior Frontend Web Developer role, there are critical skill gaps that need to be addressed to ensure a successful transition. The match score of 40 highlights the necessity for targeted learning initiatives, particularly in React for state management, REST APIs for backend integration, and modern design systems for enhanced user experience. By prioritizing these areas through structured learning steps and practical application, Shashank can not only close his current skill gaps but also position himself more competitively in the job market, with a clearer pathway to achieving his target job title and potentially opening up more senior or specialized roles in the future.",
+          "diagnostics": {
+            "criticScore": 92,
+            "plannerConfidence": 95,
+            "retryCount": 0,
+            "totalExecutionTimeMs": 1456,
+            "executionHistory": [
+              "[Planner Agent] Created plan [resumeAgent -> skillGapAgent -> learningAgent -> jobAgent -> interviewAgent -> resumeOptimizerAgent] with confidence 98% in 928ms. Reason: Given the candidate's profile and the target job, the execution plan starts with the 'resumeAgent' to extract and structure raw skills, experience, and education. This is necessary because there's no previous assessment history, and the current details might not be perfectly complete. Next, the 'skillGapAgent' audits the skills against the job title requirements to identify any gaps. Following this, the 'learningAgent', 'jobAgent', and 'interviewAgent' run in parallel to curate a custom study pathway, gather job listings, and create interview prep questions, respectively. Finally, the 'resumeOptimizerAgent' drafts a high-scoring ATS summary and provides formatting critiques. This order ensures a comprehensive approach to preparing the candidate for the target job.",
+              "[Resume Agent] Processed candidate profile. Tool Used: None. Confidence: 80%. Duration: 474ms.",
+              "[Skill Gap Agent] Analysed skills. Match Score: 40%. Gaps Found: 3. Confidence: 95%. Duration: 549ms.",
+              "[Interview Agent] Formulated 3 tailored interview rounds with dynamic questions. Confidence: 98%. Duration: 3142ms.",
+              "[Job Agent] Retrieved job listings. Jobs Found: 3. Confidence: 95%. Duration: 1568ms.",
+              "[Learning Agent] Created 3-step pathway. Resources found: 4, GitHub repositories suggested: 3. Duration: 2181ms.",
+              "[Reflection Agent] Finished system audit. Result: needsRevision=true. Details: The payload is mostly consistent, but there's a minor discrepancy in the skills section where 'basic JavaScript' is listed, yet the learning path and job requirements imply a need for more advanced JavaScript skills, particularly with React. Additionally, the job requirements often mention experience with frameworks like React or Angular, but the skills section only mentions 'basic JavaScript'.. Duration: 622ms.",
+              "[Resume Optimizer Agent] Drafted professional summary and generated 4 ATS suggestions. Confidence: 95%. Duration: 763ms.",
+              "[Critic Agent] Overall Score: 92/100. Evaluation: The generated results package demonstrates a clear and structured approach to identifying skill gaps and providing a learning path for improvement. The 'gaps' section effectively outlines areas for development, and the 'path' section offers actionable tips and resources for addressing these gaps. The 'summary' provides a concise overview of the candidate's background and aspirations, while the 'reflection' section offers insightful feedback and identifies a need for revision in the skills section to better align with job requirements. However, the score is not perfect due to the minor discrepancy in the skills section and the lack of explicit metrics for measuring progress or success in the learning path. | Quality meets criteria. Proceeding to final report compiler."
+            ]
+          }
+        }
+      }
+    ],
+    "interviewHistory": [],
+    "paymentHistory": [
+      {
+        "transactionId": "ch_strp_lavcgk3ttxb",
+        "amount": 499,
+        "currency": "INR",
+        "tier": "CAREER+",
+        "billingCycle": "monthly",
+        "gateway": "stripe",
+        "status": "PAID",
+        "timestamp": "2026-07-19T19:20:36.873Z"
+      }
+    ],
+    "_id": "user_pkql64478"
+  }
+]
