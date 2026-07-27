@@ -6,7 +6,6 @@
 
 Turn any resume and target job title into a personalized, quality-checked career roadmap — resume feedback, skill-gap analysis, a learning path, job matches, and mock interviews, generated end-to-end by a self-correcting team of AI agents.
 
-[Live Project](https://ai.studio/apps/ee4916ad-027f-4dd0-9a18-9cec07af948b) · [Getting Started](#-getting-started) · [Architecture](#-architecture) · [API Reference](#-api-reference)
 
 </div>
 
